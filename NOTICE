@@ -1,0 +1,16 @@
+Summerwave Python
+Copyright 2026 Summerwave Team
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full text.
+
+The binaries in `pythondata/` are unmodified builds from
+astral-sh/python-build-standalone (tag `20261021`) and carry their own licenses:
+CPython is distributed under the PSF License Agreement, and each bundled
+component (OpenSSL, libffi, sqlite, xz, zlib, …) keeps the license its upstream
+declares. The Apache License above covers this repository's own text — the
+directory layout, the version pointer, and the URL/hash tables — not those
+binaries.
+
+They are redistributed here so that `install.sh` can fetch a pinned interpreter
+from one place with a hash that does not change under it.

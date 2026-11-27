@@ -1,0 +1,29 @@
+# CPython 3.14.9 —— 上游地址与校验值（macOS 与 Linux 各两架构）。
+#
+# 源头是 astral-sh/python-build-standalone 的 install_only_stripped 产物：
+# 自带 pip、可整体搬移、不依赖系统 Python。选 stripped 而不是 install_only
+# 只因为体积小一半（符号表对运行没有用）。
+#
+# 键名是 <os>_<arch>_url / <os>_<arch>_sha256。客户端 install.sh 先试带 os 的键，
+# 回落不带前缀的 <arch>_url —— 回落是给「只有 macOS 条目」的旧数据留的，
+# 这里两套平台都齐，不需要回落。
+#
+# 这份文件默认**不用于下载**：默认从本仓库取同名的字节
+# （pythondata/3.14.9/<URL 末段>），校验值共用。只有 --install-python-from-source
+# 才直接回上游取。两条路径共用同一个文件名，所以落盘名一律取 URL 末段。
+
+[macos-arm64]
+macos_arm64_url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261021/cpython-3.14.9+20261021-aarch64-apple-darwin-install_only_stripped.tar.gz"
+macos_arm64_sha256 = "9f8c3480b8f0db553c270db548e8a21ae8e39df412e5661d66e8050c5c6ed2a8"
+
+[macos-amd64]
+macos_amd64_url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261021/cpython-3.14.9+20261021-x86_64-apple-darwin-install_only_stripped.tar.gz"
+macos_amd64_sha256 = "9957784870f6eb613ab82fa7ac3201627940f493e6643c749fb3f126930a4232"
+
+[linux-arm64]
+linux_arm64_url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261021/cpython-3.14.9+20261021-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"
+linux_arm64_sha256 = "6f77731d85a14ed848dd4041478cd3ed511523caa3d896b84b436a7edf13cf62"
+
+[linux-amd64]
+linux_amd64_url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261021/cpython-3.14.9+20261021-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+linux_amd64_sha256 = "561e91c1cadf30e84aec94d1917384ae3267e5f3e6e135e51fd1578bb19f4064"
